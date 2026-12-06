@@ -1,0 +1,2 @@
+rootProject.name = "AutoAdClicker"
+include ':app'
